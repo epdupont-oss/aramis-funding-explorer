@@ -21,13 +21,14 @@ raw_name,canonical_name,frequency
 3db Access AG,3db Access AG,2
 3DDD GmbH,3DDD GmbH,1
 3S Solar Plus AG,3S Solar Plus AG,3
+3S Swiss Solar Solutions AG,3S Swiss Solar Solutions AG,1
 3sigmas SA,3sigmas SA,1
 3Suns Sarl,3Suns Sarl,1
 41medical AG,41medical AG,3
 42matters AG,42matters AG,3
 4DVets AG,4DVets AG,1
 4eyes GmbH,4eyes GmbH,2
-4K-MEMS SA,4K-MEMS SA,1
+4K-MEMS SA,4K-MEMS SA,2
 4K-MEMS Sàrl,4K-MEMS Sàrl,1
 4QT Holding AG,4QT Holding AG,2
 4Quant Ltd.,4Quant Ltd.,1
@@ -116,7 +117,7 @@ advaisor AG,advaisor AG,1
 Advanced Bionics AG,Advanced Bionics AG,1
 Advanced CGS Group SA,Advanced CGS Group SA,1
 Advanced Circuit Pursuit AG,Advanced Circuit Pursuit AG,1
-Advanced Microfluidics SA,Advanced Microfluidics SA,1
+Advanced Microfluidics SA,Advanced Microfluidics SA,2
 Advanced Osteotomy Tools-AOT AG,Advanced Osteotomy Tools-AOT AG,1
 Advanon AG,Advanon AG,2
 AdVentura Works SA,AdVentura Works SA,1
@@ -124,7 +125,8 @@ Aebi & Co AG,Aebi & Co AG,2
 Aebi & Co AG Maschinenfabrik,Aebi & Co AG Maschinenfabrik,1
 aeChem Life Technologies Sàrl,aeChem Life Technologies Sàrl,2
 Aegis Rider AG,Aegis Rider AG,1
-Aeler Technologies SA,Aeler Technologies SA,1
+Aeler Technologies SA,Aeler Technologies SA,2
+Aenox Drive AG,Aenox Drive AG,1
 Aepsy AG,Aepsy AG,1
 Aequator AG,Aequator AG,3
 Aequitec AG,Aequitec AG,1
@@ -143,7 +145,8 @@ Agathon AG,Agathon AG,7
 AGB Bautechnik Aktiengesellschaft,AGB Bautechnik Aktiengesellschaft,1
 AGERE EFFICIENZA ENERGETICA SA,AGERE EFFICIENZA ENERGETICA SA,1
 AgFlow SA,AgFlow SA,1
-Agie Charmilles SA,Agie Charmilles SA,5
+AGI SDA GmbH,AGI SDA GmbH,1
+Agie Charmilles SA,Agie Charmilles SA,6
 Agile Wind Power AG,Agile Wind Power AG,2
 Agostini Georg Fischer Piping Systems Ltd.,Agostini Georg Fischer Piping Systems Ltd.,3
 AgriCircle AG,AgriCircle AG,1
@@ -151,8 +154,10 @@ Agrinorm AG,Agrinorm AG,2
 Agrogaz Lignerolle SA,Agrogaz Lignerolle SA,1
 AgroSustain SA,AgroSustain SA,2
 AGROTOMATO SA,AGROTOMATO SA,1
+agtatec ag,agtatec ag,1
 AI Medical AG,AI Medical AG,2
 AI Retailer Systems AG,AI Retailer Systems AG,2
+AI-Tails AG,AI-Tails AG,1
 AI4BD AG,AI4BD AG,1
 AICA SA,AICA SA,1
 AIDD,AIDD,1
@@ -234,6 +239,7 @@ allink AG,allink AG,1
 Allmen Infinity Approach GmbH,Allmen Infinity Approach GmbH,1
 Allmendstrasse 24,Allmendstrasse 24,1
 AlloCyte Pharmaceuticals AG,AlloCyte Pharmaceuticals AG,1
+ALLPS GmbH,ALLPS GmbH,1
 Allée de la Petite Prairie 2,Allée de la Petite Prairie 2,1
 ALMA Impact AG,ALMA Impact AG,1
 "ALMA Life, Health and Pension AG","ALMA Life, Health and Pension AG",1
@@ -257,6 +263,7 @@ AlpiMed SARL,AlpiMed SARL,1
 Alpiq Suisse AG,Alpiq Suisse AG,1
 ALPSENS TECHNOLOGIES SA,ALPSENS TECHNOLOGIES SA,1
 AlpsenTek GmbH,AlpsenTek GmbH,1
+Alpstein Clinic AG,Alpstein Clinic AG,1
 ALRO Communication SA,ALRO Communication SA,1
 ALSOLIS SA,ALSOLIS SA,1
 ALSTOM (Switzerland) AG,ALSTOM (Switzerland) AG,2
@@ -360,17 +367,18 @@ APACO AG,APACO AG,1
 Apagom AG,Apagom AG,1
 Apalia Switzerland Sàrl,Apalia Switzerland Sàrl,1
 APALION AG,APALION AG,1
+Apersys AG,Apersys AG,1
 Aperto Schweiz AG,Aperto Schweiz AG,1
 apex AG,apex AG,1
 Apidel SA,Apidel SA,2
 Apizoom Sàrl,Apizoom Sàrl,1
-APM Technica AG,APM Technica AG,2
+APM Technica AG,APM Technica AG,3
 APM Technologies SA,APM Technologies SA,1
 APP Unternehmensberatung AG,APP Unternehmensberatung AG,2
 Appenzeller Bahnen AG,Appenzeller Bahnen AG,1
 Appility AG,Appility AG,1
 APRESS SA,APRESS SA,1
-apricot 366 GmbH,apricot 366 GmbH,1
+apricot 366 GmbH,apricot 366 GmbH,2
 Aprofol AG,Aprofol AG,1
 APS Systems AG,APS Systems AG,1
 APSS Software & Services AG,APSS Software & Services AG,1
@@ -444,7 +452,7 @@ ASPHY Technologies Sàrl,ASPHY Technologies Sàrl,1
 ASPIVIX SA,ASPIVIX SA,1
 Aspivix SA,Aspivix SA,1
 ASS AG,ASS AG,1
-ass architectes associés SA,ass architectes associés SA,1
+ass architectes associés SA,ass architectes associés SA,2
 Assaia International AG,Assaia International AG,1
 Asset Management Partners AG,Asset Management Partners AG,1
 ASTES4 SA,ASTES4 SA,2
@@ -457,6 +465,7 @@ Asulab a div. of The Swatch Group R&D SA,Asulab a div. of The Swatch Group R&D S
 Asyril SA,Asyril SA,2
 atba SA,atba SA,1
 Atela SA,Atela SA,1
+Ateliers Firmann SA,Ateliers Firmann SA,1
 Atesos medical AG,Atesos medical AG,1
 atexxi Systems AG,atexxi Systems AG,1
 atfinity AG,atfinity AG,1
@@ -527,6 +536,7 @@ Ayed SamurAI Sàrl,Ayed SamurAI Sàrl,1
 AZ Design GmbH,AZ Design GmbH,1
 AZ direct AG,AZ direct AG,1
 AZAD Pharma AG,AZAD Pharma AG,3
+Azurea Technologie Horlogere SA,Azurea Technologie Horlogere SA,1
 B + R Industrie-Automation AG,B + R Industrie-Automation AG,1
 B'SYS GmbH,B'SYS GmbH,1
 "B, H Kommunikation AG","B, H Kommunikation AG",1
@@ -554,7 +564,7 @@ Balmer & Partner AG,Balmer & Partner AG,1
 Balti AG,Balti AG,2
 banana.ch SA,banana.ch SA,2
 Bandara VR GmbH,Bandara VR GmbH,1
-Bang&Clean Technologies AG,Bang&Clean Technologies AG,2
+Bang&Clean Technologies AG,Bang&Clean Technologies AG,3
 Barbara Diethelm AG,Barbara Diethelm AG,2
 Barbara Fleig Fleig Orgelbau Basel Gempenstrasse 15,Barbara Fleig Fleig Orgelbau Basel Gempenstrasse 15,1
 Barbara Oetiker Swiss granum Belpstrasse 26,Barbara Oetiker Swiss granum Belpstrasse 26,1
@@ -615,7 +625,7 @@ Belenotec AG,Belenotec AG,2
 Belimed AG,Belimed AG,1
 BELIMO Automation AG,BELIMO Automation AG,3
 Bell Schweiz AG,Bell Schweiz AG,1
-BellwaldTEC GmbH Muttenz,BellwaldTEC GmbH Muttenz,1
+BellwaldTEC GmbH Muttenz,BellwaldTEC GmbH Muttenz,2
 Ben Energy AG,Ben Energy AG,1
 Benedictis KOMP-ACT SA,Benedictis KOMP-ACT SA,1
 Benjamin Albers AIMHEDGE ESTABLISHMENT Meierhofstrasse 5 LI-9490 Vaduz +42 33 75 77 00 benjamin.albers@aim.li,Benjamin Albers AIMHEDGE ESTABLISHMENT Meierhofstrasse 5 LI-9490 Vaduz +42 33 75 77 00 benjamin.albers@aim.li,1
@@ -674,6 +684,7 @@ Bionter AG,Bionter AG,2
 Biophos SA,Biophos SA,1
 Bioreba AG,Bioreba AG,4
 BioRevels AG,BioRevels AG,1
+BioSalève SA,BioSalève SA,1
 Bioscience Medical SA,Bioscience Medical SA,1
 Biosimo AG,Biosimo AG,1
 Biosonah AG,Biosonah AG,1
@@ -748,6 +759,7 @@ BoxTango GmbH,BoxTango GmbH,1
 BR TEC Bühler AG,BR TEC Bühler AG,1
 Brac Werke AG,Brac Werke AG,1
 BRACK.CH AG,BRACK.CH AG,1
+Braid Interconnect Technologies SA,Braid Interconnect Technologies SA,1
 Braine4 AG,Braine4 AG,2
 Braingroup AG,Braingroup AG,1
 Brainwhere GmbH,Brainwhere GmbH,1
@@ -851,7 +863,8 @@ Capptoo AG,Capptoo AG,1
 Capsero AG,Capsero AG,1
 Capskin AG,Capskin AG,1
 capsule services AG,capsule services AG,1
-Capt'n Greenfin AG,Capt'n Greenfin AG,2
+Capt'n Greenfin AG,Capt'n Greenfin AG,3
+capzlog.aero AG,capzlog.aero AG,1
 Carag AG,Carag AG,1
 Caran d'Ache SA,Caran d'Ache SA,2
 Carbo-Link AG,Carbo-Link AG,1
@@ -884,6 +897,7 @@ Cashare AG,Cashare AG,1
 Casram SA,Casram SA,1
 Castro First Industries SA,Castro First Industries SA,1
 Caulys SA,Caulys SA,1
+Cavin - Baudat (Grandson) SA,Cavin - Baudat (Grandson) SA,1
 CBusiness Services GmbH,CBusiness Services GmbH,1
 CCHE Lausanne SA,CCHE Lausanne SA,1
 CDNP Centre de développ. des nouveaux pr Div. of The Swatch Group R&D SA,CDNP Centre de développ. des nouveaux pr Div. of The Swatch Group R&D SA,1
@@ -924,6 +938,7 @@ Chemin du Praz-du-Perey 5,Chemin du Praz-du-Perey 5,1
 Chemin du Signal 25,Chemin du Signal 25,1
 Chemische Fabrik Schärer & Schläpfe r AG,Schaerer Schlaepfer AG,2
 Chestonag Automation AG,Chestonag Automation AG,1
+CHIMPORT GmbH,CHIMPORT GmbH,1
 Chipus,Chipus,1
 Chiron Services GmbH,Chiron Services GmbH,1
 CHIRON Swiss SA,CHIRON Swiss SA,1
@@ -962,6 +977,7 @@ Christoph Stalder Jowa Erlenwiesenstrasse 9,Christoph Stalder Jowa Erlenwiesenst
 Christophe Barraud Association Mobsya Chemin du closel 3,Christophe Barraud Association Mobsya Chemin du closel 3,1
 Christophe Nicolet Power Vision Engineering SaRL Chemin des Champs-Courbes 1,Christophe Nicolet Power Vision Engineering SaRL Chemin des Champs-Courbes 1,2
 ChromaCon AG,ChromaCon AG,1
+Chronoject GmbH,Chronoject GmbH,1
 CHT Switzerland AG,CHT Switzerland AG,1
 Cidre Christian Barbé,Cidre Christian Barbé,1
 Cielo Azzurro SA,Cielo Azzurro SA,2
@@ -978,6 +994,7 @@ CISCO Systems GmbH,CISCO Systems GmbH,1
 Cisco Systems International Sarl,Cisco Systems International Sarl,1
 CISEL Informatique SA,CISEL Informatique SA,1
 Cistec AG,Cistec AG,1
+CityFoundry AG,CityFoundry AG,1
 CiVaG AG,CiVaG AG,1
 Claassen Scailyte AG,Claassen Scailyte AG,1
 Clara Esteve St. Galler Stadtwerke,Clara Esteve St. Galler Stadtwerke,1
@@ -1013,6 +1030,7 @@ Climeworks AG,Climeworks AG,1
 Clinerion AG,Clinerion AG,1
 Clinerion Ltd,Clinerion Ltd,2
 Clinica Luganese Moncucco SA,Clinica Luganese Moncucco SA,1
+Clinique Vétélys SA,Clinique Vétélys SA,1
 CloudSigma AG,CloudSigma AG,1
 Clustertec AG,Clustertec AG,1
 CM Informatik AG,CM Informatik AG,1
@@ -1043,6 +1061,7 @@ Combioxin SA,Combioxin SA,1
 Combivap AG c/o Solve GmbH,Combivap AG c/o Solve GmbH,1
 Combo AG,Combo AG,1
 Combustion and flow solutions GmbH,Combustion and flow solutions GmbH,1
+Come-Back Sàrl,Come-Back Sàrl,1
 Comelec SA,Comelec SA,5
 Comet AG,Comet AG,1
 Comlab AG,Comlab AG,2
@@ -1061,6 +1080,7 @@ COMTECSWISS AG,COMTECSWISS AG,1
 Conarch GmbH,Conarch GmbH,1
 Concable AG,Concable AG,2
 ConceptIris GmbH,ConceptIris GmbH,1
+Concircle Schweiz AG,Concircle Schweiz AG,1
 Concret AG,Concret AG,2
 condenZero GmbH,condenZero GmbH,1
 Condis SA,Condis SA,3
@@ -1085,6 +1105,7 @@ CONTEXA SA,CONTEXA SA,3
 Contovista AG,Contovista AG,1
 Contrinex AG,Contrinex AG,2
 Convadis AG,Convadis AG,1
+Convidis AG,Convidis AG,1
 convoltas AG,convoltas AG,1
 Coperitus GmbH,Coperitus GmbH,1
 Coratec AG,Coratec AG,1
@@ -1109,6 +1130,7 @@ Cosimo Mazzotta SICREX Sagl Via Nuova 7,Cosimo Mazzotta SICREX Sagl Via Nuova 7,
 Cotecna Inspection SA,Cotecna Inspection SA,1
 CovalX AG,CovalX AG,2
 Cowa Thermal Solutions AG,Cowa Thermal Solutions AG,3
+Coworking Neuchâtel SARL,Coworking Neuchâtel SARL,1
 CP PUMPEN AG,CP PUMPEN AG,3
 CPC AG,CPC AG,4
 CQ Corporate Fashion GmbH,CQ Corporate Fashion GmbH,1
@@ -1128,6 +1150,7 @@ Creditreform AG,Creditreform AG,2
 creditworld AG,creditworld AG,1
 Creoptix AG,Creoptix AG,2
 Cridea Akustik AG,Cridea Akustik AG,1
+Crion SA,Crion SA,1
 crisp industrial design GmbH,crisp industrial design GmbH,1
 cropled AG,cropled AG,1
 CrossTEQ AG,CrossTEQ AG,2
@@ -1213,6 +1236,7 @@ DAX Holding AG,DAX Holding AG,1
 Dayzzi Schweiz AG,Dayzzi Schweiz AG,1
 DBS System SA,DBS System SA,1
 DC SWISS S.A.,DC SWISS S.A.,1
+DCP Client Partner AG,DCP Client Partner AG,1
 de Alegria Echezarraga Velohub AG,de Alegria Echezarraga Velohub AG,1
 De Almeida Martins Swiss Custom Watches SA,De Almeida Martins Swiss Custom Watches SA,1
 De Bethune SA,De Bethune SA,1
@@ -1243,6 +1267,7 @@ Deloitte Consulting AG,Deloitte Consulting AG,2
 Delta 3D GmbH,Delta 3D GmbH,1
 Delta JS AG,Delta JS AG,1
 DeltaMem AG,DeltaMem AG,1
+DeltaSpark AG,DeltaSpark AG,1
 Delvitech SA,Delvitech SA,5
 Demo SCOPE AG,Demo SCOPE AG,1
 Demont Technologies Sàrl,Demont Technologies Sàrl,1
@@ -1305,6 +1330,7 @@ Div. of The Swatch Group R&D SA,Div. of The Swatch Group R&D SA,1
 Dividat AG,Dividat AG,1
 Dixero International SA,Dixero International SA,1
 DjeBots Sàrl,DjeBots Sàrl,1
+DMG MORI Schweiz AG,DMG MORI Schweiz AG,1
 DNA Sport Management Sàrl,DNA Sport Management Sàrl,1
 Do Well Technologies SA,Do Well Technologies SA,1
 Docetis Sàrl,Docetis Sàrl,1
@@ -1450,6 +1476,7 @@ e-domizil AG,e-domizil AG,1
 E-Force One AG,E-Force One AG,1
 E-FORCE ONE AG,E-FORCE ONE AG,1
 E-liberty services Sàrl,E-liberty services Sàrl,1
+e-mergency AG,e-mergency AG,1
 e-novent SA,e-novent SA,1
 e-swissolar AG,e-swissolar AG,1
 E-Xpert Solution SA,E-Xpert Solution SA,1
@@ -1498,6 +1525,7 @@ Edidact SA,Edidact SA,1
 edu-RD GmbH,edu-RD GmbH,1
 Eduardo Granado Edelsun s.à.r.l. Rue de la Gare 5,Eduardo Granado Edelsun s.à.r.l. Rue de la Gare 5,1
 Educabay SA,Educabay SA,1
+educamatt altermatt,educamatt altermatt,1
 efach AG,efach AG,1
 efficient.capital AG,efficient.capital AG,1
 Effizienzagentur Schweiz AG,Effizienzagentur Schweiz AG,1
@@ -1564,6 +1592,7 @@ Emmanuel Savioz Phi Pharma Place du Midi 36,Emmanuel Savioz Phi Pharma Place du 
 Emmentaler Switzerland,Emmentaler Switzerland,1
 Emmi Schweiz AG,Emmi Schweiz AG,1
 eMonitor GmbH,eMonitor GmbH,1
+emost AG,emost AG,1
 EMProtec AG,EMProtec AG,1
 EMS Chemie AG,EMS Chemie AG,2
 EMS SA,EMS SA,1
@@ -1574,8 +1603,9 @@ En Budron D5,En Budron D5,2
 Enairys Powertech SA,Enairys Powertech SA,1
 Enba GmbH,Enba GmbH,1
 Enclustra GmbH,Enclustra GmbH,1
+Encontrol AG,Encontrol AG,1
 Endress+Hauser Flowtec AG,Endress+Hauser Flowtec AG,2
-Endress+Hauser Process Solutions AG,Endress+Hauser Process Solutions AG,1
+Endress+Hauser Process Solutions AG,Endress+Hauser Process Solutions AG,2
 Enea GmbH,Enea GmbH,1
 ENECA GmbH,ENECA GmbH,1
 Enerbit GmbH,Enerbit GmbH,1
@@ -1603,11 +1633,12 @@ Enterprise Bot GmbH,Enterprise Bot GmbH,1
 "Entraîneur d'Aviron, Nicholas Bourn","Entraîneur d'Aviron, Nicholas Bourn",1
 ENVICAN GmbH,ENVICAN GmbH,2
 EP Solutions SA,EP Solutions SA,1
-epikur international AG,epikur international AG,1
+epikur international AG,epikur international AG,2
 EPoS Technologies SA,EPoS Technologies SA,1
 Eposint AG,Eposint AG,1
 epyMetrics AG,epyMetrics AG,1
 EQUA Solutions AG,EQUA Solutions AG,1
+EQUAL CARE AG,EQUAL CARE AG,1
 EQUAL PROFIT Sàrl,EQUAL PROFIT Sàrl,1
 Equans Services AG,Equans Services AG,1
 EraCal Therapeutics AG,EraCal Therapeutics AG,1
@@ -1627,6 +1658,7 @@ esave ag,esave ag,1
 esave AG,esave AG,1
 Eschbach Horsemanship AG,Eschbach Horsemanship AG,1
 Escherstrasse 18,Escherstrasse 18,1
+eScooterLab,eScooterLab,1
 ESGroup AG,ESGroup AG,1
 ESH Médias Editions SA,ESH Médias Editions SA,1
 Eskenazi SA,Eskenazi SA,2
@@ -1648,6 +1680,7 @@ Etraz 1,Etraz 1,1
 ETS Energie-Technik-Systeme AG,ETS Energie-Technik-Systeme AG,1
 Eturnity AG,Eturnity AG,1
 Etzelstrasse 39,Etzelstrasse 39,1
+Euelbräu GmbH,Euelbräu GmbH,1
 Eugen Seitz AG,Eugen Seitz AG,1
 EUGEN SEITZ AG,EUGEN SEITZ AG,1
 EurAsia Competence AG,EurAsia Competence AG,1
@@ -1712,6 +1745,7 @@ Facedapter Sàrl,Facedapter Sàrl,2
 FAES-PWR ESTECH AG,FAES-PWR ESTECH AG,2
 Fafco S.A.,Fafco S.A.,1
 Fagus Jura SA,Fagus Jura SA,1
+Fagus Suisse SA,Fagus Suisse SA,1
 Fahnen-Schwyzer AG,Fahnen-Schwyzer AG,1
 Fahrländer Partner Raumentwicklung AG,Fahrländer Partner Raumentwicklung AG,1
 FairCapital SA,FairCapital SA,1
@@ -1719,6 +1753,7 @@ Fairpicture AG,Fairpicture AG,1
 FairyMotion Sàrl,FairyMotion Sàrl,1
 Faiveley Transport Schwab AG,Faiveley Transport Schwab AG,1
 Falu AG,Falu AG,1
+Fankhauser Arealentwicklungen AG,Fankhauser Arealentwicklungen AG,1
 Fankhauser Solar AG,Fankhauser Solar AG,1
 Farmtec AG,Farmtec AG,2
 Fashwell AG,Fashwell AG,1
@@ -1765,6 +1800,7 @@ Filtrox AG,Filtrox AG,4
 Financial Risk Pilot AG,Financial Risk Pilot AG,2
 Fine Energy AG,Fine Energy AG,1
 Fire Systems SA,Fire Systems SA,1
+FireDrone AG,FireDrone AG,1
 Firmenich SA,Firmenich SA,3
 FIRMENICH SA,FIRMENICH SA,4
 First Climate (Switzerland) AG,First Climate (Switzerland) AG,1
@@ -1788,6 +1824,7 @@ Flavio Ravani SwissRenova Dorfmattweg 8a,Flavio Ravani SwissRenova Dorfmattweg 8
 FLAWA AG,FLAWA AG,1
 Flawa AG,Flawa AG,1
 Fleco Power AG,Fleco Power AG,1
+FlexEVility GmbH,FlexEVility GmbH,1
 flexfactory AG,flexfactory AG,1
 Flink Robotics AG,Flink Robotics AG,1
 Flisom AG,Flisom AG,3
@@ -1822,6 +1859,7 @@ foodwaste.ch AG,foodwaste.ch AG,1
 Forbo-Giubiasco SA,Forbo-Giubiasco SA,2
 ForeKnowledge GmbH,ForeKnowledge GmbH,1
 Forensity AG,Forensity AG,1
+ForenSwiss SA,ForenSwiss SA,1
 FORIMTECH SA,FORIMTECH SA,1
 Form AG,Form AG,1
 Formenbau AG,Formenbau AG,1
@@ -1871,6 +1909,7 @@ Fromagerie Bory SA,Fromagerie Bory SA,1
 Frontify AG,Frontify AG,2
 Frostag Food-Centrum AG,Frostag Food-Centrum AG,1
 FrostForge SA,FrostForge SA,1
+FrugalTec AG,FrugalTec AG,1
 Fruitful Farming AG,Fruitful Farming AG,1
 Frutiger Company AG,Frutiger Company AG,1
 Frye GmbH,Frye GmbH,1
@@ -1886,6 +1925,7 @@ Fusion Lab Technologies Sàrl,Fusion Lab Technologies Sàrl,1
 Futec AG,Futec AG,1
 FutureITcom GmbH,FutureITcom GmbH,1
 futureLAB AG,futureLAB AG,1
+Fy Cappa Biologics AG,Fy Cappa Biologics AG,1
 FZSONICK SA,FZSONICK SA,1
 Félix Bussières ID Quantique,Félix Bussières ID Quantique,3
 G,G,1
@@ -1924,6 +1964,7 @@ Gebr. Augsburger AG,Gebr. Augsburger AG,1
 Gebr. Gloor AG,Gebr. Gloor AG,3
 Geering Engineering GmbH,Geering Engineering GmbH,1
 GEFISWISS SA,GEFISWISS SA,1
+Geflügelverlad AG,Geflügelverlad AG,1
 Gehrer AG,Gehrer AG,1
 Gemeinsam Nachhaltig,Gemeinsam Nachhaltig,1
 GENE PREDICTIS SA,GENE PREDICTIS SA,1
@@ -1932,6 +1973,7 @@ General Electric GmbH,General Electric GmbH,2
 GeneusChem GmbH,GeneusChem GmbH,1
 Geniobeton SA,Geniobeton SA,1
 Genknowme SA,Genknowme SA,1
+Genny Factory SA,Genny Factory SA,1
 Genohm SA,Genohm SA,1
 Genomsys SA,Genomsys SA,1
 Genossenschaft Davohnen,Genossenschaft Davohnen,1
@@ -1974,6 +2016,7 @@ GF Piping Systems Ltd.,GF Piping Systems Ltd.,1
 GF Precicast Ceramics SA,GF Precicast Ceramics SA,2
 Ghazouani Novostia SA,Ghazouani Novostia SA,1
 Ghelma AG,Ghelma AG,2
+GhenPower SA,GhenPower SA,1
 Giacomo Sani Lehmann - Visconti Sagl Via Ronge 86,Giacomo Sani Lehmann - Visconti Sagl Via Ronge 86,1
 Gianinetti SA - Travaux Spéciaux,Gianinetti SA - Travaux Spéciaux,1
 Gianluca Corbellini Hive Power Sagl,Gianluca Corbellini Hive Power Sagl,1
@@ -1986,6 +2029,7 @@ Gilles Rondin Chocolat Villars Route de la fonderie 18,Gilles Rondin Chocolat Vi
 Gilytics AG,Gilytics AG,1
 Gimalon AG,Gimalon AG,1
 GINES GmbH,GINES GmbH,1
+Ginkgo Holding AG,Ginkgo Holding AG,1
 Giorgio inacta AG,Giorgio inacta AG,1
 Giovanelli Fruchtimport AG,Giovanelli Fruchtimport AG,2
 GIPSAir GmbH,GIPSAir GmbH,2
@@ -2006,7 +2050,7 @@ Globalité Management Sàrl,Globalité Management Sàrl,1
 Globaz SA,Globaz SA,1
 Globogal AG,Globogal AG,1
 Globogal Immobilien AG,Globogal Immobilien AG,1
-Glucoloop AG,Glucoloop AG,1
+Glucoloop AG,Glucoloop AG,2
 Glue Software Engineering AG,Glue Software Engineering AG,1
 Glycemicon AG,Glycemicon AG,2
 GlycoEra AG,GlycoEra AG,1
@@ -2137,10 +2181,12 @@ Harmonius GmbH,Harmonius GmbH,1
 Haro photrack AG,Haro photrack AG,1
 HARTING AG,HARTING AG,1
 Hatebur Umformmaschinen AG,Hatebur Umformmaschinen AG,2
+Hauert HBG Dünger AG,Hauert HBG Dünger AG,1
 HAUG Kompressoren AG,HAUG Kompressoren AG,1
+Hauser & Hauser GmbH,Hauser & Hauser GmbH,1
 Hawa Sliding Solutions AG,Hawa Sliding Solutions AG,2
 Haya Therapeutics SA,Haya Therapeutics SA,2
-HBI Haerter AG,HBI Haerter AG,1
+HBI Haerter AG,HBI Haerter AG,2
 HBT-ISOL AG,HBT-ISOL AG,1
 Hch. Kündig & Cie. AG,Hch. Kündig & Cie. AG,2
 HCP SWISS GmbH,HCP SWISS GmbH,1
@@ -2187,6 +2233,7 @@ Hess & Co AG,Hess & Co AG,1
 het Reve Dividat AG,het Reve Dividat AG,2
 Heule Werkzeug AG,Heule Werkzeug AG,1
 Hexagon Technology Center GmbH,Hexagon Technology Center GmbH,9
+Hexem SA,Hexem SA,1
 Hexis AG,Hexis AG,3
 HEXISENSE SA,HEXISENSE SA,1
 heyPatient AG,heyPatient AG,1
@@ -2195,7 +2242,7 @@ HighDim GmbH,HighDim GmbH,2
 HIGHTEC MC AG,HIGHTEC MC AG,1
 Hilderbrand et Cie SA,Hilderbrand et Cie SA,1
 Hilti AG,Hilti AG,6
-Hilti Aktiengesellschaft,Hilti Aktiengesellschaft,2
+Hilti Aktiengesellschaft,Hilti Aktiengesellschaft,3
 Hinni AG,Hinni AG,1
 Hirschberg Engineering AG,Hirschberg Engineering AG,1
 Hitachi Energy AG,Hitachi Energy AG,2
@@ -2206,6 +2253,7 @@ Hivoduct AG,Hivoduct AG,1
 HKG Consulting AG,HKG Consulting AG,1
 HKS Fördertechnik AG,HKS Fördertechnik AG,1
 HL Technology SA,HL Technology SA,1
+HLTHY Group AG,HLTHY Group AG,1
 Hmonster Sàrl,Hmonster Sàrl,1
 HO-Matic AG,HO-Matic AG,1
 Hochdorf Swiss Nutrition AG,Hochdorf Swiss Nutrition AG,1
@@ -2275,6 +2323,7 @@ Härtli DIGI SENS AG,Härtli DIGI SENS AG,1
 Hüsler AG,Hüsler AG,1
 Hüsler Nest AG,Hüsler Nest AG,1
 Hüsser Holzleimbau AG,Hüsser Holzleimbau AG,1
+i-spring Systems AG,i-spring Systems AG,1
 I.O.M. Healthstyle AG,I.O.M. Healthstyle AG,1
 I.O.M. Institut Osteopathische Medi zin AG,I.O.M. Institut Osteopathische Medi zin AG,1
 Iabsis Sàrl,Iabsis Sàrl,2
@@ -2294,9 +2343,11 @@ Idealesse GmbH,Idealesse GmbH,1
 Idevo AG,Idevo AG,1
 Idiag AG,Idiag AG,1
 IDIAG AG,IDIAG AG,2
+iDIP Solution AG,iDIP Solution AG,1
 Idonus Sàrl,Idonus Sàrl,3
 IDS Schweiz AG,IDS Schweiz AG,1
 IDUN Technologies AG,IDUN Technologies AG,4
+iebs AG,iebs AG,1
 "IEM Ingenierie Electronique, Menoud IEM SA","IEM Ingenierie Electronique, Menoud IEM SA",2
 IEROM SA,IEROM SA,1
 iFAS ERP AG,iFAS ERP AG,1
@@ -2304,10 +2355,12 @@ IG group Data solutions SA,IG group Data solutions SA,1
 IG group SA,IG group SA,1
 IG group Sion région SA,IG group Sion région SA,1
 IGemetris Technologies SA,IGemetris Technologies SA,1
+IgniTech GmbH,IgniTech GmbH,1
 Igonos SA,Igonos SA,2
 Ihssan Hazhaz Campus Genevois de Haute Horlogerie Branch of Richemont International S Rue AndrÃ©-De-Garrini 7,Ihssan Hazhaz Campus Genevois de Haute Horlogerie Branch of Richemont International S Rue AndrÃ©-De-Garrini 7,1
 II-VI Laser Enterprise GmbH,II-VI Laser Enterprise GmbH,2
 iii solutions GmbH,iii solutions GmbH,1
+Ikerian AG,Ikerian AG,1
 iKompar SA,iKompar SA,1
 Ilario Garbani Farina Bóna Sagl,Ilario Garbani Farina Bóna Sagl,1
 Im Fennen 1a,Im Fennen 1a,1
@@ -2319,15 +2372,18 @@ Immark AG,Immark AG,1
 ImmoCompass AG,ImmoCompass AG,1
 IMMOMIG SA,IMMOMIG SA,2
 Immoos GmbH,Immoos GmbH,1
+"IMMOOS GmbH, Bergungs- und Sicherhe","IMMOOS GmbH, Bergungs- und Sicherhe",1
 ImmoTrack AG,ImmoTrack AG,1
 IMP Bautest AG,IMP Bautest AG,2
 IMPAAKT SA,IMPAAKT SA,1
+Impact.build GmbH,Impact.build GmbH,1
 impactvise AG,impactvise AG,1
 Implenia AG,Implenia AG,1
 Implenia Schweiz AG,Implenia Schweiz AG,4
 Impli AG,Impli AG,1
 Importexa S.A.,Importexa S.A.,1
 Impregna GmbH,Impregna GmbH,1
+IMPROVE mobility GmbH,IMPROVE mobility GmbH,1
 Improvement Group AG,Improvement Group AG,1
 Imprägnierwerk AG,Imprägnierwerk AG,2
 IMT MASKEN UND TEILUNGEN AG,IMT MASKEN UND TEILUNGEN AG,2
@@ -2339,6 +2395,7 @@ Inarco-Chemie AG,Inarco-Chemie AG,1
 Incrementum AG,Incrementum AG,1
 InCube Capital AG,InCube Capital AG,1
 INDEOTEC SA,INDEOTEC SA,1
+indern in der Stadt Bern,indern in der Stadt Bern,1
 Industrie Biomediche Insubri SA,Industrie Biomediche Insubri SA,1
 Industrielack AG,Industrielack AG,1
 Industriestrasse 6,Industriestrasse 6,1
@@ -2395,6 +2452,7 @@ InSphero AG,InSphero AG,7
 Institut Straumann AG,Institut Straumann AG,9
 INSU-Pharma AG,INSU-Pharma AG,1
 InSun SA,InSun SA,1
+Intect AG,Intect AG,1
 Integra Biosciences AG,Integra Biosciences AG,1
 Integral Change GmbH,Integral Change GmbH,1
 Integralis Personal Treuhand AG,Integralis Personal Treuhand AG,1
@@ -2427,6 +2485,7 @@ Inventx AG,Inventx AG,2
 Invisia AG,Invisia AG,1
 iOnctura SA,iOnctura SA,4
 IONIGHT AG,IONIGHT AG,1
+ions Sàrl,ions Sàrl,1
 IOxOS Technologies SA,IOxOS Technologies SA,1
 IP Keys Sàrl,IP Keys Sàrl,1
 ipeak Infosystems GmbH,ipeak Infosystems GmbH,1
@@ -2488,6 +2547,7 @@ Jean-pierre Querro Manufacture Horlog. Valfleurier Branch of Richemont Internati
 Jeannine Huck AIDD Bâtiment C / EPFL Innovation Park,Jeannine Huck AIDD Bâtiment C / EPFL Innovation Park,1
 Jellypipe AG,Jellypipe AG,1
 Jenni Yuon Control AG,Jenni Yuon Control AG,1
+Jenni-Holz AG,Jenni-Holz AG,1
 Jenny Science AG,Jenny Science AG,1
 Jens Galdiks Schweizerische Bundesbahnen SBB Car,Jens Galdiks Schweizerische Bundesbahnen SBB Car,1
 JESA SA,JESA SA,1
@@ -2545,6 +2605,7 @@ Kaffeemacher GmbH,Kaffeemacher GmbH,1
 Kaffeerösterei Hosennen AG,Kaffeerösterei Hosennen AG,1
 Kafibank AG,Kafibank AG,1
 Kai Saeger bonacasa ag,Kai Saeger bonacasa ag,1
+Kairos Medical AG,Kairos Medical AG,1
 KAISER AG,KAISER AG,1
 Kaiser Engineering GmbH,Kaiser Engineering GmbH,2
 Kalbermatten Acrostak (Schweiz) AG,Kalbermatten Acrostak (Schweiz) AG,1
@@ -2605,6 +2666,7 @@ Kinaesthetics Schweiz AG,Kinaesthetics Schweiz AG,2
 Kinematica AG,Kinematica AG,3
 Kinitic SA,Kinitic SA,1
 Kisling AG,Kisling AG,3
+Kisman AG,Kisman AG,1
 Kissling AG,Kisling AG,1
 Kistenfabrik AG,Kistenfabrik AG,1
 Kistler AG,Kistler AG,1
@@ -2614,6 +2676,7 @@ KITRO SA,KITRO SA,1
 Kizy Tracking SA,Kizy Tracking SA,1
 KKS Ultraschall AG,KKS Ultraschall AG,1
 Klangraum Gysin GmbH,Klangraum Gysin GmbH,1
+Klepsydra Technologies AG,Klepsydra Technologies AG,1
 Klewel SA,Klewel SA,1
 "Klibühni, Das Theater","Klibühni, Das Theater",1
 Klinik Gais AG,Klinik Gais AG,2
@@ -2634,6 +2697,7 @@ Kompotoi AG,Kompotoi AG,1
 Konduko SA,Konduko SA,1
 Konova AG,Konova AG,1
 Konrad Schafroth SmartFish Engineering Breitenweg 10,Konrad Schafroth SmartFish Engineering Breitenweg 10,1
+Konstruct Labs SA,Konstruct Labs SA,1
 Kontextplan AG,Kontextplan AG,1
 Konvekta AG,Konvekta AG,1
 Kopter Group AG,Kopter Group AG,1
@@ -2696,6 +2760,7 @@ L.E.S.S. SA,L.E.S.S. SA,1
 L.I.F.E. CORPORATION Sàrl,L.I.F.E. CORPORATION Sàrl,1
 L2F SA,L2F SA,2
 La Manufacture CSC SARL,La Manufacture CSC SARL,1
+La Petite Chenille GmbH,La Petite Chenille GmbH,1
 La Petite Épicerie Sàrl,La Petite Épicerie Sàrl,1
 La Pierre Blanche résidences SA,La Pierre Blanche résidences SA,1
 La Prairie Group AG,La Prairie Group AG,1
@@ -2709,6 +2774,7 @@ Lakers Sport AG,Lakers Sport AG,1
 Lalande Infrascreen SA,Lalande Infrascreen SA,1
 Lamello AG,Lamello AG,2
 Lamina Technologies SA,Lamina Technologies SA,1
+LANCRY Natural Capital Advisory AG,LANCRY Natural Capital Advisory AG,1
 Landis+Gyr AG,Landis+Gyr AG,2
 Landscale AG,Landscale AG,1
 Lange Johnson Electric International AG,Lange Johnson Electric International AG,3
@@ -2718,6 +2784,7 @@ Lapp Engineering & Co.,Lapp Engineering & Co.,2
 Lapp Tec AG,Lapp Tec AG,1
 Largo Films SA,Largo Films SA,2
 Lars Zinniker fagusnoir KLG,Lars Zinniker fagusnoir KLG,1
+Laser Process Intelligence Sàrl,Laser Process Intelligence Sàrl,1
 Laurent Galibert AIDD Bâtiment C / EPFL Innovation Park,Laurent Galibert AIDD Bâtiment C / EPFL Innovation Park,1
 Laurent Müller Bombardier Transportation Schweiz A Brown-Boveri-Strasse 5,Laurent Müller Bombardier Transportation Schweiz A Brown-Boveri-Strasse 5,1
 Lawrence Legal SA,Lawrence Legal SA,1
@@ -2728,7 +2795,7 @@ LD SWITZERLAND SA,LD SWITZERLAND SA,1
 Le Cercle des Horlogers SA,Le Cercle des Horlogers SA,1
 Le Temps SA,Le Temps SA,1
 Lead IT Sàrl,Lead IT Sàrl,1
-leadXpro AG,leadXpro AG,1
+leadXpro AG,leadXpro AG,2
 LeanBI AG,LeanBI AG,2
 Leaves AG,Leaves AG,1
 LEDCity AG,LEDCity AG,2
@@ -2758,6 +2825,7 @@ Lestoprex AG,Lestoprex AG,1
 Leutenegger & Frei AG,Leutenegger & Frei AG,2
 Leutwyler Kühlanlagen AG,Leutwyler Kühlanlagen AG,1
 Levatura SA,Levatura SA,1
+level-up consulting gmbh,level-up consulting gmbh,1
 Levitronix GmbH,Levitronix GmbH,5
 LGtec AG,LGtec AG,2
 Libattion GmbH,Libattion GmbH,2
@@ -2771,6 +2839,7 @@ Liebherr Maschinen Bulle AG,Liebherr Maschinen Bulle AG,1
 Liebi LNC AG,Liebi LNC AG,2
 Liechtensteinische Landesbank AG,Liechtensteinische Landesbank AG,1
 Lienhard Office Group AG,Lienhard Office Group AG,1
+LIFE SPIRIT ALCHEMISTS,LIFE SPIRIT ALCHEMISTS,1
 Lifelike SA,Lifelike SA,3
 LiGenius Solutions AG,LiGenius Solutions AG,1
 Lightswing Solar Sàrl,Lightswing Solar Sàrl,2
@@ -2825,6 +2894,7 @@ LOYCO SA,LOYCO SA,1
 Loïc Desfayes Dpendent - Drone Independent System Chemin du Vigny 1,Loïc Desfayes Dpendent - Drone Independent System Chemin du Vigny 1,1
 Loïc Leray Deepsquare,Loïc Leray Deepsquare,1
 LPX AG,LPX AG,1
+LS instruments,LS instruments,1
 LS Instruments AG,LS Instruments AG,1
 LSPR AG,LSPR AG,1
 LTS light technic solution AG,LTS light technic solution AG,1
@@ -2867,6 +2937,7 @@ Lémo S.A.,Lémo S.A.,1
 Lüdi Swiss AG,Lüdi Swiss AG,1
 Lütolf AG,Lütolf AG,1
 M&F Engineering AG,M&F Engineering AG,3
+M-A-S Mobile Anaesthesie Systeme AG,M-A-S Mobile Anaesthesie Systeme AG,1
 M. Helbling AG,M. Helbling AG,1
 MABI Robotic AG,MABI Robotic AG,2
 Mabimmune Diagnostics AG,Mabimmune Diagnostics AG,2
@@ -3149,6 +3220,7 @@ Mobil in Time AG,Mobil in Time AG,1
 mobil Kunststoffprofile AG,mobil Kunststoffprofile AG,1
 mobil Werke AG,mobil Werke AG,1
 Mobilidée Sàrl,Mobilidée Sàrl,1
+Mobility Genossenschaft,Mobility Genossenschaft,1
 MOBILTRADE SA,MOBILTRADE SA,1
 Mobyfly SA,Mobyfly SA,1
 Modubois SA,Modubois SA,1
@@ -3196,6 +3268,7 @@ Movement SA,Movement SA,1
 MovementSciences AG,MovementSciences AG,1
 MoveYourMind AG,MoveYourMind AG,1
 MOWA Healthcare AG,MOWA Healthcare AG,2
+MPC Therapeutics SA,MPC Therapeutics SA,1
 MPower Ventures AG,MPower Ventures AG,4
 MPS Micro Precision Systems AG,MPS Micro Precision Systems AG,3
 MPS Tech Switzerland Sàrl,MPS Tech Switzerland Sàrl,2
@@ -3204,6 +3277,7 @@ MSCI Barra (Suisse) Sàrl,MSCI Barra (Suisse) Sàrl,1
 MSP CONSTRUCTION AG,MSP CONSTRUCTION AG,1
 msr Electronics GmbH,msr Electronics GmbH,1
 MST Microsieve Technologies GmbH,MST Microsieve Technologies GmbH,1
+MST MicroSieve Technologies GmbH,MST Microsieve Technologies GmbH,1
 MST Systemtechnik AG,MST Systemtechnik AG,2
 MSW Aviation Service GmbH,MSW Aviation Service GmbH,1
 mta robotics AG,mta robotics AG,2
@@ -3234,6 +3308,7 @@ müco produktions AG,müco produktions AG,1
 Mühlebach AG,Mühlebach AG,1
 Mühlenen BASF Schweiz AG,Mühlenen BASF Schweiz AG,2
 Müller Wüst AG,Müller Wüst AG,1
+Müller-Elektronik AG,Müller-Elektronik AG,1
 MÜLLER-STEINAG HOLDING AG,MÜLLER-STEINAG HOLDING AG,1
 Nader Erfani Mobi-Let SÃ rl Chemin des Etaches 4,Nader Erfani Mobi-Let SÃ rl Chemin des Etaches 4,1
 Nagi Bioscience SA,Nagi Bioscience SA,1
@@ -3249,6 +3324,7 @@ Nanograde AG,Nanograde AG,2
 Nanoleq AG,Nanoleq AG,1
 nanoleq GmbH,nanoleq GmbH,1
 NanoLockin GmbH,NanoLockin GmbH,2
+Nanolynx Biologics AG,Nanolynx Biologics AG,1
 nanoSpace AG,nanoSpace AG,1
 Nanosurf AG,Nanosurf AG,6
 nanoTRONIC AG,nanoTRONIC AG,1
@@ -3299,6 +3375,7 @@ Neutrik AG,Neutrik AG,1
 Neutromedics AG,Neutromedics AG,2
 Neuvoo Switzerland Sàrl,Neuvoo Switzerland Sàrl,1
 NEVELTEC Sàrl,NEVELTEC Sàrl,1
+NEVIS Security AG,NEVIS Security AG,1
 NEVO AG,NEVO AG,1
 New Celio Electronics GmbH,New Celio Electronics GmbH,1
 New Generation Tanks SA,New Generation Tanks SA,1
@@ -3310,6 +3387,7 @@ new-win AG,new-win AG,1
 NewGreenTec GmbH,NewGreenTec GmbH,2
 Newscron SA,Newscron SA,1
 Nexenic AG,Nexenic AG,2
+Nexergy Sàrl,Nexergy Sàrl,1
 Nexgen AG,Nexgen AG,1
 NexMR AG,NexMR AG,1
 nexoya AG,nexoya AG,2
@@ -3374,6 +3452,7 @@ Novigenix SA,Novigenix SA,2
 NovImmune SA,NovImmune SA,1
 NOVO-CRISTAL SA,NOVO-CRISTAL SA,1
 novoMOF AG,novoMOF AG,1
+Nowcast Political Analytics GmbH,Nowcast Political Analytics GmbH,1
 nowon AG,nowon AG,1
 NOZAG AG,NOZAG AG,1
 NTI AG,NTI AG,2
@@ -3412,15 +3491,17 @@ Oeko-Service Schweiz AG,Oeko-Service Schweiz AG,1
 OekoSolve AG,OekoSolve AG,8
 Oelhydraulik Hagenbuch AG,Oelhydraulik Hagenbuch AG,1
 Oerlikon Metco AG,Oerlikon Metco AG,4
-"Oerlikon Metco AG, Wohlen","Oerlikon Metco AG, Wohlen",3
+"Oerlikon Metco AG, Wohlen","Oerlikon Metco AG, Wohlen",4
 Oerlikon Surface Solutions AG,Oerlikon Surface Solutions AG,1
-"Oerlikon Surface Solutions AG, Pfäf","Oerlikon Surface Solutions AG, Pfäf",1
+"Oerlikon Surface Solutions AG, Pfäf","Oerlikon Surface Solutions AG, Pfäf",2
 "Oerlikon Surface Solutions AG, Pfäf fikon","Oerlikon Surface Solutions AG, Pfäf fikon",2
 Oertli-Instrumente AG,Oertli-Instrumente AG,2
+Oetiker Schweiz AG,Oetiker Schweiz AG,1
 Ofenfabrik Schenk AG,Ofenfabrik Schenk AG,1
 OFFLINE GmbH,OFFLINE GmbH,1
 Ogawa Bloom Diagnostics AG,Ogawa Bloom Diagnostics AG,1
 OLF S.A.,OLF S.A.,1
+OlistiQa SA,OlistiQa SA,1
 Oliver Gessl Mamimoves KLG Eichbühlstrasse 23,Oliver Gessl Mamimoves KLG Eichbühlstrasse 23,1
 Oliver Loisel Loisel Equity Management Suurstoffi 8,Oliver Loisel Loisel Equity Management Suurstoffi 8,1
 Oliver Rosa Buero Oliver Rosa Werkgasse 5,Oliver Rosa Buero Oliver Rosa Werkgasse 5,1
@@ -3443,6 +3524,7 @@ On AG,On AG,4
 Oncobit AG,Oncobit AG,2
 onCyt Microbiology AG,onCyt Microbiology AG,2
 Ondo ExelOP SA,Ondo ExelOP SA,1
+one,one,1
 one11 AG,one11 AG,1
 one2seven GmbH,one2seven GmbH,1
 Oneconsult AG,Oneconsult AG,1
@@ -3484,7 +3566,7 @@ Orell Füssli Sicherheitsdruck AG,Orell Füssli Sicherheitsdruck AG,1
 Orgelbau Kuhn AG,Orgelbau Kuhn AG,1
 Origammi Switzerland GmbH,Origammi Switzerland GmbH,1
 Orion Biotechnology Holding SA,Orion Biotechnology Holding SA,1
-Oris SA,Oris SA,3
+Oris SA,Oris SA,4
 Orolia Switzerland SA,Orolia Switzerland SA,1
 OrphAnalytics SA,OrphAnalytics SA,1
 Orphanbiotec AG,Orphanbiotec AG,2
@@ -3493,9 +3575,10 @@ ORTHO-TEAM AG,ORTHO-TEAM AG,2
 Ortho-Team Bern AG,Ortho-Team Bern AG,1
 ORTHO-TEAM Dynamic AG,ORTHO-TEAM Dynamic AG,1
 ORTHO-TEAM Luzern AG,ORTHO-TEAM Luzern AG,1
-Ortho-Team Partner AG,Ortho-Team Partner AG,1
+Ortho-Team Partner AG,Ortho-Team Partner AG,2
 Orthopädie Bähler AG,Orthopädie Bähler AG,1
 Orvinum AG,Orvinum AG,2
+Orvio Energy Intelligence AG,Orvio Energy Intelligence AG,1
 Oryl Photonics SA,Oryl Photonics SA,1
 Oscar Cubero Quantum Zurich Ifangstrasse 68,Oscar Cubero Quantum Zurich Ifangstrasse 68,1
 Oscilloquartz SA,Oscilloquartz SA,2
@@ -3531,11 +3614,13 @@ Pannatier Kinntek Sàrl,Pannatier Kinntek Sàrl,1
 Pantec Biosolutions AG,Pantec Biosolutions AG,1
 Pantec Engineering AG,Pantec Engineering AG,2
 PanVega AG,PanVega AG,2
+Papers AG,Papers AG,1
 Pappy GmbH,Pappy GmbH,1
 PARADOX ENGINEERING SA,PARADOX ENGINEERING SA,1
 Paradox Engineering SA,Paradox Engineering SA,1
 Paradvisor GmbH,Paradvisor GmbH,1
 Parashift AG,Parashift AG,2
+Pareto Solutions Sàrl,Pareto Solutions Sàrl,1
 Parithera SA,Parithera SA,2
 PARO AG,PARO AG,1
 Parquery AG,Parquery AG,1
@@ -3559,6 +3644,7 @@ Patrick Bender SanitasVital Patrick Bender,Patrick Bender SanitasVital Patrick B
 Patrick Horka South Pole Carbon Asset Management Technoparkstrasse 1,Patrick Horka South Pole Carbon Asset Management Technoparkstrasse 1,1
 Patrick Trinkler ID Quantique,Patrick Trinkler ID Quantique,2
 Patrik Geisselhardt Verein Swiss Recycling Obstgartenstrasse 28,Patrik Geisselhardt Verein Swiss Recycling Obstgartenstrasse 28,1
+Patrimeum Sàrl,Patrimeum Sàrl,1
 Pattern BioSciences AG,Pattern BioSciences AG,1
 Paul Baldini AG,Paul Baldini AG,1
 Paula Bezzola EQUAM Stiftung Effingerstrasse 25,Paula Bezzola EQUAM Stiftung Effingerstrasse 25,1
@@ -3587,6 +3673,7 @@ Pernilla Olabi-Vogt ASCENDANCY Transformational Service Sonnmatt 16,Pernilla Ola
 Perréard Partners Investment SA,Perréard Partners Investment SA,1
 Perseo pharma AG,Perseo pharma AG,1
 Personal Trainer SARL,Personal Trainer SARL,1
+PersonalData.IO,PersonalData.IO,1
 Personalized Medical Products SA,Personalized Medical Products SA,1
 PersonalPulse GmbH,PersonalPulse GmbH,1
 Peter Brandenberger Radex Hofweg 28,Peter Brandenberger Radex Hofweg 28,1
@@ -3656,6 +3743,7 @@ Planpartner AG,Planpartner AG,1
 PlantCare AG,PlantCare AG,2
 Planteam S AG,Planteam S AG,1
 Planted Foods AG,Planted Foods AG,3
+Planzer Synergistics AG,Planzer Synergistics AG,1
 Plasmadiam Sàrl,Plasmadiam Sàrl,1
 plasNifix AG,plasNifix AG,1
 Plastika Balumag AG,Plastika Balumag AG,1
@@ -3682,6 +3770,7 @@ Polarmond AG,Polarmond AG,1
 Polarstern GmbH,Polarstern GmbH,2
 Polipraxis AG,Polipraxis AG,1
 polybloc AG,polybloc AG,2
+Polybloc AG,Polybloc AG,1
 Polycontact AG,Polycontact AG,1
 Polygal AG,Polygal AG,2
 polygal ag,polygal ag,1
@@ -3718,6 +3807,7 @@ Prediggo SA,Prediggo SA,1
 pregnolia AG,pregnolia AG,2
 Premel SA,Premel SA,1
 Prestige Immobilien AG,Prestige Immobilien AG,2
+Prewen AG,Prewen AG,1
 Prility Products AG,Prility Products AG,1
 PRIMA Lab SA,PRIMA Lab SA,2
 Prime Systems GmbH,Prime Systems GmbH,1
@@ -3742,7 +3832,7 @@ PRODAFT Sàrl,PRODAFT Sàrl,2
 Prodalgo AG,Prodalgo AG,1
 prodartis AG,prodartis AG,2
 Prodlog GmbH,Prodlog GmbH,1
-Produits Dentaires SA,Produits Dentaires SA,1
+Produits Dentaires SA,Produits Dentaires SA,2
 Produktschmiede GmbH,Produktschmiede GmbH,1
 Prof. Bruhn & Partner AG,Prof. Bruhn & Partner AG,1
 Professor Doktor Daniel Bertrand HiQScreen SàRL Route de Compois 6,Professor Doktor Daniel Bertrand HiQScreen SàRL Route de Compois 6,2
@@ -3758,6 +3848,7 @@ Projekte AG,Projekte AG,1
 Projets et Réalisations Sàrl,Projets et Réalisations Sàrl,1
 Prolistic GmbH,Prolistic GmbH,1
 promaFox AG,promaFox AG,1
+Promotec Service GmbH,Promotec Service GmbH,1
 Prona SA,Prona SA,1
 Prospective Instruments GmbH,Prospective Instruments GmbH,4
 Prospective Media Services AG,Prospective Media Services AG,1
@@ -3767,6 +3858,7 @@ Proton Technologies AG,Proton Technologies AG,1
 Protoscar SA,Protoscar SA,1
 ProtoShape GmbH,ProtoShape GmbH,2
 Protzek Biotec GmbH,Protzek Biotec GmbH,1
+Proviande Genossenschaft,Proviande Genossenschaft,1
 Provida AG,Provida AG,1
 Prowerb AG,Prowerb AG,1
 Proxity SA,Proxity SA,1
@@ -3777,6 +3869,7 @@ Próspero Panzo Filipe Journey to Real Life Filipe & Bischofberger Dufourstrasse
 Psinex Ventures GmbH,Psinex Ventures GmbH,1
 PSS AG,PSS AG,1
 PubliBike AG,PubliBike AG,1
+Public Discourse Foundation,Public Discourse Foundation,1
 PublicFinance GmbH,PublicFinance GmbH,1
 publicXdata AG,publicXdata AG,1
 PulseOn SA,PulseOn SA,1
@@ -3862,6 +3955,7 @@ Rayform SA,Rayform SA,1
 RBR Geophysics GmbH,RBR Geophysics GmbH,1
 RC Tritec AG,RC Tritec AG,2
 re-fer AG,re-fer AG,6
+re-win,re-win,1
 re:spondelligent GmbH,re:spondelligent GmbH,2
 Rea Diagnostics SA,Rea Diagnostics SA,1
 Readily3D SA,Readily3D SA,1
@@ -3873,8 +3967,10 @@ record Türautomation AG,record Türautomation AG,1
 REDANCE GmbH,REDANCE GmbH,1
 RedElec Technologie SA,RedElec Technologie SA,1
 Redguard AG,Redguard AG,1
+REG.LAS Schweiz AG,REG.LAS Schweiz AG,1
 Regatron AG,Regatron AG,2
 Regazzi SA,Regazzi SA,1
+REGDATA SA,REGDATA SA,1
 Regedent AG,Regedent AG,1
 Regen Lab SA,Regen Lab SA,2
 regenHU Ltd,regenHU Ltd,4
@@ -3882,7 +3978,7 @@ Regenosca SA,Regenosca SA,1
 Regent Beleuchtungskörper AG,Regent Beleuchtungskörper AG,1
 Regli Energy Systems AG,Regli Energy Systems AG,1
 Regloplas AG,Regloplas AG,6
-Reha-Stim Medtec AG,Reha-Stim Medtec AG,2
+Reha-Stim Medtec AG,Reha-Stim Medtec AG,3
 ReHaptix GmbH,ReHaptix GmbH,1
 REHAU Vertriebs AG,REHAU Vertriebs AG,1
 Reichle & De-Massari AG,Reichle & De-Massari AG,1
@@ -3890,6 +3986,7 @@ Reinke coatmaster AG,Reinke coatmaster AG,1
 Reinke Winterthur Instruments AG,Reinke Winterthur Instruments AG,1
 Reishauer AG,Reishauer AG,3
 Relec SA,Relec SA,1
+relyz AG,relyz AG,1
 REM Analytics SA,REM Analytics SA,1
 Remo Rusca VillageOffice Genossenschaft Kramgasse 58,Remo Rusca VillageOffice Genossenschaft Kramgasse 58,1
 Renata AG,Renata AG,2
@@ -3930,7 +4027,7 @@ Rheon Medical SA,Rheon Medical SA,1
 Rheonics GmbH,Rheonics GmbH,2
 RHI Magnesita Switzerland AG,RHI Magnesita Switzerland AG,1
 Rhomberg Sersa Rail AG,Rhomberg Sersa Rail AG,1
-Rhovica Neuroimaging AG,Rhovica Neuroimaging AG,1
+Rhovica Neuroimaging AG,Rhovica Neuroimaging AG,2
 RIBAG Licht AG,RIBAG Licht AG,1
 RIBE Moto GmbH,RIBE Moto GmbH,1
 Ricardo Monleone MEET SAGL via S. Giorgio 7,Ricardo Monleone MEET SAGL via S. Giorgio 7,1
@@ -4011,6 +4108,7 @@ Roth Technik GmbH,Roth Technik GmbH,1
 roth4foot GmbH,roth4foot GmbH,1
 Rotho Kunststoff AG,Rotho Kunststoff AG,1
 "Rothpletz, Lienhard + Cie AG","Rothpletz, Lienhard + Cie AG",1
+Rotorborne Sagl,Rotorborne Sagl,1
 Rotstift AG,Rotstift AG,1
 Rotz SecureCell AG,Rotz SecureCell AG,1
 Route de Bâle 1,Route de Bâle 1,1
@@ -4070,6 +4168,7 @@ SADOA AG,SADOA AG,1
 SAEKI Robotics AG,SAEKI Robotics AG,2
 Safe Swiss Cloud AG,Safe Swiss Cloud AG,1
 safematic GmbH,safematic GmbH,1
+Safespace Research AG,Safespace Research AG,1
 Safran Colibrys SA,Safran Colibrys SA,1
 Sage Schweiz AG,Sage Schweiz AG,1
 Sager AG,Sager AG,2
@@ -4139,6 +4238,7 @@ Schlossberg Switzerland AG,Schlossberg Switzerland AG,1
 Schlunegger Transporte AG,Schlunegger Transporte AG,1
 Schmid & Partner Engineering AG,Schmid & Partner Engineering AG,3
 SCHMID GROUP GmbH,SCHMID GROUP GmbH,1
+Schmidhauser Segelmacherei GmbH,Schmidhauser Segelmacherei GmbH,1
 Schmidlin Vici DBS AG,Schmidlin Vici DBS AG,1
 Schmiedwerk Stooss AG,Schmiedwerk Stooss AG,1
 SCHNEEBERGER AG Lineartechnik,SCHNEEBERGER AG Lineartechnik,1
@@ -4173,6 +4273,7 @@ SDAutomation SA,SDAutomation SA,1
 SE MusicLab AG,SE MusicLab AG,1
 Sean Lally Architecture Sàrl,Sean Lally Architecture Sàrl,1
 Search & Co. Group GmbH,Search & Co. Group GmbH,1
+SeasON Energy AG,SeasON Energy AG,1
 Seccom GmbH,Seccom GmbH,1
 Secondworld Sarl,Secondworld Sarl,1
 SECUDE International AG,SECUDE International AG,3
@@ -4215,6 +4316,7 @@ SENSOPTIC SA,SENSOPTIC SA,3
 Sensoryx AG,Sensoryx AG,1
 SensScore Digital GmbH,SensScore Digital GmbH,1
 Sentiras GmbH,Sentiras GmbH,1
+Separatic Sàrl,Separatic Sàrl,1
 Sepmtis GmbH,Sepmtis GmbH,1
 Serai AG,Serai AG,1
 Seraina Soldner SINGA Schweiz Lindenbachstrasse 11,Seraina Soldner SINGA Schweiz Lindenbachstrasse 11,1
@@ -4231,6 +4333,8 @@ SFC KOENIG AG,SFC KOENIG AG,2
 Sferalp SA,Sferalp SA,1
 SFO Partners Lugano SA,SFO Partners Lugano SA,1
 SFS Group Schweiz AG,SFS Group Schweiz AG,1
+SHAIVE AG,SHAIVE AG,1
+Shape Biopharmaceuticals AG,Shape Biopharmaceuticals AG,1
 Share your BICAR AG,Share your BICAR AG,1
 Shared Object Sàrl,Shared Object Sàrl,1
 Sharely AG,Sharely AG,1
@@ -4293,6 +4397,7 @@ Skan AG,Skan AG,3
 Skate Academy GmbH,Skate Academy GmbH,1
 SKILLS FINDER AG,SKILLS FINDER AG,3
 Skillue AG,Skillue AG,1
+Skinspan Technologies AG,Skinspan Technologies AG,1
 Skuani AG,Skuani AG,1
 Skunk Sports AG,Skunk Sports AG,1
 Sky-Frame AG,Sky-Frame AG,2
@@ -4321,6 +4426,7 @@ Smash Labs Sagl,Smash Labs Sagl,1
 SMD Swiss Medical Devices AG,SMD Swiss Medical Devices AG,1
 Smedt IMMUTHES Sàrl,Smedt IMMUTHES Sàrl,1
 Smixin AG,Smixin AG,1
+Smo'key,Smo'key,1
 smolsys AG,smolsys AG,2
 SMS Concast AG,SMS Concast AG,2
 SMS Spinnler AG,SMS Spinnler AG,1
@@ -4367,6 +4473,7 @@ soRec AG,soRec AG,1
 Soudronic AG,Soudronic AG,1
 SOUDRONIC AG,SOUDRONIC AG,1
 Space Pharma SA,Space Pharma SA,1
+Spaceinnovators GmbH,Spaceinnovators GmbH,1
 SpacePNT Sàrl,SpacePNT Sàrl,1
 Spacetek Technology AG,Spacetek Technology AG,1
 Spacewise AG,Spacewise AG,1
@@ -4433,6 +4540,7 @@ Stefano Borreca GE Power Services Global R&D Engineering Leader Brown-Boveri-Str
 Stegmann Innovation GmbH,Stegmann Innovation GmbH,1
 Stegro AG,Stegro AG,1
 StehrenLine Sàrl,StehrenLine Sàrl,1
+Steiger galvanotechnique SA,Steiger galvanotechnique SA,1
 Steiger Participations SA,Steiger Participations SA,1
 Steinemann Technology AG,Steinemann Technology AG,3
 Steinwiesstrasse 32,Steinwiesstrasse 32,1
@@ -4452,12 +4560,14 @@ STOKYS SYSTEME AG,STOKYS SYSTEME AG,1
 Stoll Giroflex AG,Stoll Giroflex AG,1
 Stoppani Metal Systems,Stoppani Metal Systems,1
 Storytelling Akademie GmbH,Storytelling Akademie GmbH,1
-Storz Medical AG,Storz Medical AG,2
+Storz Medical AG,Storz Medical AG,3
 Straaten Techsep SA,Straaten Techsep SA,1
+Straintest GmbH,Straintest GmbH,1
 strat.excellence AG,strat.excellence AG,1
 Straub Medical AG,Straub Medical AG,1
 Straub Werke AG,Straub Werke AG,1
 Straumann Villeret SA,Straumann Villeret SA,1
+Stream Ocean AG,Stream Ocean AG,1
 Streamer Electric AG,Streamer Electric AG,1
 Streamer International AG,Streamer International AG,2
 streamwise gmbh,streamwise gmbh,1
@@ -4470,6 +4580,7 @@ Streng Plastic AG,Streng Plastic AG,2
 StressHead AG,StressHead AG,1
 Stromal Therapeutics AG,Stromal Therapeutics AG,1
 Stromidee GmbH,Stromidee GmbH,1
+struktur,struktur,1
 Stryker GmbH,Stryker GmbH,3
 Ström SA,Ström SA,1
 Strüby Holzbau AG,Strüby Holzbau AG,1
@@ -4477,6 +4588,7 @@ Stuart V-Labs SA,Stuart V-Labs SA,1
 Studart Redbiotec AG,Studart Redbiotec AG,1
 Studer Innotec SA,Studer Innotec SA,2
 Studer Professional Audio GmbH,Studer Professional Audio GmbH,2
+Studio Stieger GmbH,Studio Stieger GmbH,1
 Stäubli AG,Stäubli AG,1
 Stäubli Electrical Connectors AG,Stäubli Electrical Connectors AG,1
 Stäubli Sargans AG,Stäubli Sargans AG,2
@@ -4532,12 +4644,13 @@ Swiss Biotech SA,Swiss Biotech SA,1
 Swiss Birdradar Solution AG,Swiss Birdradar Solution AG,1
 Swiss Can Machinery AG,Swiss Can Machinery AG,1
 Swiss Cluster AG,Swiss Cluster AG,1
-Swiss CMT AG,Swiss CMT AG,1
+Swiss CMT AG,Swiss CMT AG,2
 Swiss Cyber Gate AG,Swiss Cyber Gate AG,1
 Swiss Environment AG,Swiss Environment AG,1
 Swiss F-light GmbH,Swiss F-light GmbH,2
 SWISS FIBERTEC AG,SWISS FIBERTEC AG,1
 Swiss Financial Studies GmbH,Swiss Financial Studies GmbH,1
+SWISS FOOD RESEARCH,SWISS FOOD RESEARCH,1
 SWISS Gate AG,SWISS Gate AG,1
 Swiss Helicopter SA - Ticino,Swiss Helicopter SA - Ticino,2
 Swiss Innovation Valley AG,Swiss Innovation Valley AG,1
@@ -4582,6 +4695,7 @@ SwissInspect Sàrl,SwissInspect Sàrl,1
 SwissKH Sàrl,SwissKH Sàrl,1
 Swisslitho AG,Swisslitho AG,2
 Swissmeca SA,Swissmeca SA,2
+SWISSOJA SA,SWISSOJA SA,1
 SwissOptic AG,SwissOptic AG,3
 swisspeers AG,swisspeers AG,2
 SwissPiranha GmbH,SwissPiranha GmbH,1
@@ -4608,13 +4722,14 @@ Synacts GmbH,Synacts GmbH,1
 Synaestech Sarl,Synaestech Sarl,1
 Synapto GmbH,Synapto GmbH,1
 SYNBONE AG,SYNBONE AG,2
+Synbora AG,Synbora AG,1
 Synctech SA,Synctech SA,1
 Synendos Therapeutics AG,Synendos Therapeutics AG,1
 Synergy Health Däniken AG,Synergy Health Däniken AG,1
 Syngenta Crop Protection AG,Syngenta Crop Protection AG,2
 Synhelion SA,Synhelion SA,1
 Synopta GmbH,Synopta GmbH,1
-Synova S.A.,Synova S.A.,5
+Synova S.A.,Synova S.A.,6
 Synova SA,Synova SA,2
 Synple Chem AG,Synple Chem AG,2
 Synpulse Schweiz AG,Synpulse Schweiz AG,1
@@ -4632,7 +4747,7 @@ SYSTAG System Technik AG,SYSTAG System Technik AG,1
 Systech Analytics SA ABarthel Sàrl,Systech Analytics SA ABarthel Sàrl,1
 Systemorph AG,Systemorph AG,1
 Systems SA,Systems SA,2
-Sécheron SA,Sécheron SA,1
+Sécheron SA,Sécheron SA,2
 Séduna SCT SA,Séduna SCT SA,1
 T-LVG TECHNOLOGIES AG,T-LVG TECHNOLOGIES AG,2
 t2b AG,t2b AG,1
@@ -4648,6 +4763,7 @@ Tameq Schweiz GmbH,Tameq Schweiz GmbH,1
 Tancredi Rochira Green Island (Inverde AG) Högle 920,Tancredi Rochira Green Island (Inverde AG) Högle 920,1
 TANIT Services SA,TANIT Services SA,1
 Tanner Sportwaffen AG,Tanner Sportwaffen AG,1
+Tanovis AG,Tanovis AG,1
 Tap AG,Tap AG,2
 Taracell AG,Taracell AG,1
 tarnanai gmbh,tarnanai gmbh,1
@@ -4718,6 +4834,7 @@ Thierry Melly Semtech Neuchâtel,Thierry Melly Semtech Neuchâtel,1
 Thierry Navarro Swissinnov Product sàrl Etraz 1,Thierry Navarro Swissinnov Product sàrl Etraz 1,1
 Thierry Weber ALPHA MECHANICS WEBER Thierry Rue du Village 3,Thierry Weber ALPHA MECHANICS WEBER Thierry Rue du Village 3,1
 Thin Film Physics AG,Thin Film Physics AG,1
+Thinkery AG,Thinkery AG,1
 Thinkgate AG,Thinkgate AG,1
 Thomas Anner teltec systems ag Oberebenestrasse 11,Thomas Anner teltec systems ag Oberebenestrasse 11,1
 Thomas Bachmann Schweizerische Mobiliar Versicherun Bundesgasse 35,Thomas Bachmann Schweizerische Mobiliar Versicherun Bundesgasse 35,1
@@ -4734,7 +4851,10 @@ Thyssenkrupp Presta AG,Thyssenkrupp Presta AG,7
 Thömus Veloshop AG,Thömus Veloshop AG,1
 TIARA Teppichboden AG,TIARA Teppichboden AG,1
 Tiba AG,Tiba AG,1
+Ticinocom SA,Ticinocom SA,1
+TIFFY Power Storage AG,TIFFY Power Storage AG,1
 Tillotts Pharma AG,Tillotts Pharma AG,1
+Timber Carbon Solutions AG,Timber Carbon Solutions AG,1
 Timber Structures 3.0 AG,Timber Structures 3.0 AG,1
 Timell Jakob Härdi AG,Timell Jakob Härdi AG,1
 timewise AG,timewise AG,1
@@ -4771,6 +4891,7 @@ Torevitis SA,Torevitis SA,1
 Tornos SA,Tornos SA,4
 TOSA swisstech Sàrl,TOSA swisstech Sàrl,1
 Tosatti SuSoS AG,Tosatti SuSoS AG,2
+Tosco SA,Tosco SA,1
 Touchless Automation GmbH,Touchless Automation GmbH,1
 Touchless Biometric Systems AG,Touchless Biometric Systems AG,1
 toz GmbH,toz GmbH,1
@@ -4783,6 +4904,7 @@ Trade Academic World GmbH,Trade Academic World GmbH,1
 Trade Monkey GmbH,Trade Monkey GmbH,1
 Trafag AG,Trafag AG,3
 tragu AG,tragu AG,1
+Transcality AG,Transcality AG,1
 Translait S.A.,Translait S.A.,1
 Trapeze Switzerland GmbH,Trapeze Switzerland GmbH,1
 Tratson GmbH,Tratson GmbH,1
@@ -4797,7 +4919,8 @@ Triopan AG,Triopan AG,2
 Trojan mobile Health AG,Trojan mobile Health AG,1
 Tropenhaus Frutigen AG,Tropenhaus Frutigen AG,1
 True Wealth AG,True Wealth AG,1
-TrueDyne Sensors AG,TrueDyne Sensors AG,1
+TrueDyne Sensors AG,TrueDyne Sensors AG,3
+Truffer AG,Truffer AG,1
 Trumpf Laser Marking System AG,Trumpf Laser Marking System AG,5
 Trumpf Maschinen AG,Trumpf Maschinen AG,1
 Tscharner Gerüstbau AG,Tscharner Gerüstbau AG,1
@@ -4838,6 +4961,7 @@ Umtec Technologie AG,Umtec Technologie AG,2
 UMushroom AG,UMushroom AG,1
 Unbound Potential AG,Unbound Potential AG,1
 UNE Works SA,UNE Works SA,1
+ung,"Entsorgung St.Gallen, Abfallentsorgung",1
 Unico Swiss Tex GmbH,Unico Swiss Tex GmbH,1
 unicum ag,unicum ag,1
 Unilube AG,Unilube AG,1
@@ -4929,9 +5053,11 @@ Verhoeven Christian GE Power Services Brown-Boveri-Strasse 7,Christian Verhoeven
 Veriset AG,Veriset AG,1
 VeriSign Sàrl,VeriSign Sàrl,1
 Verkehrshaus der Schweiz (VHS),Verkehrshaus der Schweiz (VHS),1
-VEROPE AG,VEROPE AG,1
+VEROPE AG,VEROPE AG,2
 Versantis AG,Versantis AG,3
+Vertical Access Group SA,Vertical Access Group SA,1
 Vescore Solutions AG,Vescore Solutions AG,1
+Veser AI GmbH,Veser AI GmbH,1
 Vestergaard Sàrl,Vestergaard Sàrl,1
 Via Alpsu 62,Via Alpsu 62,1
 via Belvedere 5,via Belvedere 5,1
@@ -4977,7 +5103,7 @@ Vistonia AG,Vistonia AG,1
 Visval AG,Visval AG,1
 Vital Solutions Swiss AG,Vital Solutions Swiss AG,1
 Vitarbo AG,Vitarbo AG,2
-Vitra AG,Vitra AG,1
+Vitra AG,Vitra AG,2
 Vivent SA,Vivent SA,4
 Viventis Microscopy Sàrl,Viventis Microscopy Sàrl,1
 Vivior AG,Vivior AG,1
@@ -5020,6 +5146,7 @@ WaltGalmarini AG,WaltGalmarini AG,1
 Wanddruck GmbH,Wanddruck GmbH,1
 Wandfluh AG,Wandfluh AG,2
 Wanner Chocolat Frey AG,Wanner Chocolat Frey AG,1
+WASSER FÜR WASSER - WFW,WASSER FÜR WASSER - WFW,1
 Watt4U Sàrl,Watt4U Sàrl,1
 WattAnyWhere SA,WattAnyWhere SA,1
 WATTELSE AG,WATTELSE AG,1
@@ -5066,7 +5193,7 @@ Wilhelm AG,Wilhelm AG,1
 Wilhelm Schmidlin AG,Wilhelm Schmidlin AG,1
 Willemin-Macodel SA,Willemin-Macodel SA,1
 Willistattstrasse 23,Willistattstrasse 23,1
-Willy A. Bachofen AG,Willy A. Bachofen AG,1
+Willy A. Bachofen AG,Willy A. Bachofen AG,2
 Windergie GmbH,Windergie GmbH,1
 WindShape Sàrl,WindShape Sàrl,1
 WinJi AG,WinJi AG,2
@@ -5082,7 +5209,7 @@ Witschi Electronic AG,Witschi Electronic AG,2
 Witty Works AG,Witty Works AG,2
 WMC Sinterstar AG,WMC Sinterstar AG,1
 Wolff Conser - ESG verifier SA,Wolff Conser - ESG verifier SA,1
-Wolfram Industrie GmbH,Wolfram Industrie GmbH,1
+Wolfram Industrie GmbH,Wolfram Industrie GmbH,2
 Wolfram Willuhn,Wolfram Willuhn,1
 wood & field GmbH,wood & field GmbH,1
 Woodhopper KlG,Woodhopper KlG,1
@@ -5145,6 +5272,7 @@ Zeid Intravision SA,Zeid Intravision SA,1
 Zeilenwerk GmbH,Zeilenwerk GmbH,1
 Zeintra AG,Zeintra AG,1
 Zellweger Management Consultants AG,Zellweger Management Consultants AG,3
+Zenit run GmbH,Zenit run GmbH,1
 Zenna GmbH,Zenna GmbH,1
 Zennous SA,Zennous SA,1
 Zeochem AG,Zeochem AG,1
@@ -5175,4 +5303,5 @@ Zwischbachweg 14,Zwischbachweg 14,1
 Zynnon AG,Zynnon AG,2
 Zünd Systemtechnik AG,Zünd Systemtechnik AG,2
 Zürcher Freilager AG,Zürcher Freilager AG,1
+éscale cosmétique Monika Cavada,éscale cosmétique Monika Cavada,1
 Ölfrei GmbH,Ölfrei GmbH,1
